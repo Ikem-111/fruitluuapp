@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <title>Fruitluu</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="bootstrap/css/bootstrap.css" rel="stylesheet" />
+  
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Nunito+Sans:ital,wght@0,200;1,200&family=Nunito:ital,wght@0,200;1,200&family=Poppins:ital,wght@0,200;1,200&display=swap" rel="stylesheet">
+
+  <style>
+    .carousel img {
+      height: 500px;
+      object-fit: cover;
+    }
+
+    img {
+      max-width: 100%;
+    }
+
+    a {
+      text-decoration: none;
+      color: black;
+    }
+
+    .navis {
+      background-color:#198754;
+    }
+
+    .description,
+    .categories,
+    .planner,
+    .play-text {
+      font-family: "Poppins", sans-serif;
+    }
+
+
+    .play-text {
+      font-weight: 900;
+      font-style: italic;
+    }
+
+    .planner {
+      font-weight: 600;
+      font-style: italic;
+    }
+
+    .header {
+      background-color: green;
+    }
+
+    .banana {
+     background-color:green;
+    }
+
+    .footer {
+      background-color: white;
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    .card-img-top {
+      height: 180px;
+      object-fit: cover;
+    }
+
+
+
+      .navbar-brand img {
+        width: 40px;
+      }
+
+      .banana .col {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark navis fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="fruitluu.html">Fruitluu</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="fruitluu.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#">More</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="fruitplan.html">My subscription</a></li>
+            <li><a class="dropdown-item" href="Age_plan.html">Special Plan</a></li>
+          </ul>
+        </li>
+      </ul>
+      <a href="profile.html">
+        <img src="images/profile1.jpg" alt="profile" class="rounded-circle p-2" style="width: 50px;" />
+      </a>
+      <form class="d-flex ms-3">
+        <input class="form-control me-2" type="search" placeholder="Search" />
+        <button class="btn btn-light" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Header -->
+<div class="container-fluid pt-5 mt-5">
+  <div class="row header align-items-center">
+    <div class="col-md-6 p-5">
+      <h1 class="play-text text-white">“Bite into Health,<br><span style="color:orange">No Matter Your Age!”</span></h1>
+      <p class="categories text-white">📌 The best way to stay healthy<br>Add more fresh fruit daily for real, wholesome nutrition!</p>
+    </div>
+    <div class="col-md-6 text-center">
+      <img src="images/phone4.png" class="img-fluid" alt="phone4" />
+      <img src="images/phone5.png" class="img-fluid" alt="phone5" />
+    </div>
+  </div>
+
+  <!-- Categories -->
+  <div class="row mt-5">
+    <div class="col">
+      <h2 class="categories"><u>Categories</u></h2>
+    </div>
+  </div>
+  <div class="row row-cols-2 row-cols-sm-3 row-cols-md-4 g-3 mt-2">
+    <div class="col">
+      <div class="card">
+        <img src="images/carrot.png" class="" alt="blackberry" />
+      </div>
+    </div>
+    <div class="col">
+      <div class="card">
+        <img src="images/peach.jpg" class="" alt="peach" />
+      </div>
+    </div>
+    <div class="col">
+      <div class="card">
+        <img src="images/drink.png" class="" alt="drink" />
+      </div>
+    </div>
+    <div class="col">
+      <div class="card">
+        <img src="images/egg.jpg" class="" alt="egg" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Popular Fruits -->
+  <div class="row mt-5">
+    <div class="col">
+      <h2 class="categories">Popular Fruits</h2>
+    </div>
+  </div>
+  <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-3 mt-2">
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/melon.jpg" class="card-img-top" alt="melon" />
+        <div class="card-body">
+          <h5 class="card-title"> <!-- Button trigger modal -->
+<button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#exampleModal3">
+  Water Melon
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal3" tabindex="-1" aria-labelledby="exampleModal3Label" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModal3Label">Water Melon</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/melon.jpg" alt="water-melon" width="300px"/>
+       <p class="font-family:'poppins';">🍉 Watermelon
+Cool, crisp, and irresistibly juicy, watermelon is the ultimate thirst-quencher. Packed with water, vitamin C, and antioxidants </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Add to Cart</button>
+        <button type="button" class="btn btn-primary"><a href="shop.html">Shop</a></button>
+      </div>
+    </div>
+  </div>
+</div></h5>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/peach.jpg" class="card-img-top" alt="peach" />
+        <div class="card-body">
+          <h5 class="card-title">  <!-- Button trigger modal -->
+<button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#exampleModal2">
+  Peach
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModal2Label" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModal2Label">Peach</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="images/peach.jpg"/>
+             <p>🍑 Peach
+Sweet, soft, and sun-kissed, peaches are bursting with juicy flavor and natural goodness. Rich in vitamins A and C, they help nourish your skin,<br> support immunity, and refresh you with every bite. </p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Add to Cart</button>
+        <button type="button" class="btn btn-primary"><a href="shop.html">Shop</a></button>
+      </div>
+    </div>
+  </div>
+</div>  </h5>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card h-100">
+        <img src="images/avonew.png" class="card-img-top" alt="avocado" />
+        <div class="card-body">
+          <h5 class="card-title"> <!-- Button trigger modal -->
+<button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#exampleModal1">
+  Avocado
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal1" tabindex="-1" aria-labelledby="exampleModal1Label" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModal1Label">Avocado Pear</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+             <img src="images/avo.jpg" alt="avocado"/>
+       <p class="mt-3">🥑 Avocado Pear
+Avocado pear is a creamy, nutrient-rich fruit known for its buttery texture and mild flavor. Packed with healthy fats, fiber, and essential vitamins like E, K, and B6, it supports heart health and keeps you full longer.</p>
+             
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Add to Cart</button>
+        <button type="button" class="btn btn-primary"><a href="shop.html">Shop</a></button>
+      </div>
+    </div>
+  </div>
+</div></h5>
+        </div>
+      </div>
+    </div>
+    <div class="col">
+      
+        <div class="card h-100 w-100">
+          <img src="images/app1.jpg" class="card-img-top" alt="apple" />
+          <div class="card-body">
+            <h5 class="card-title">            <!-- Button trigger modal -->
+<button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Apple
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Apple</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+             <img src="images/app1.jpg" class="rounded float-start" alt="...">
+             <p class="mt-5">🍎 Apple
+Crisp, juicy, and naturally sweet, apples are a timeless favorite packed with fiber, vitamin C, and antioxidants.<br> Perfect for snacking, baking, or juicing, they support heart health and boost immunity.
+</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Add to cart</button>
+        <button type="button" class="btn btn-primary"><a href="shop.html">Shop</a></button>
+      </div>
+    </div>
+  </div>
+</div><img src="images/love.png" width="20px" /></h5>
+          </div>
+        </div>
+
+    </div>
+  </div>
+
+  <!-- Planner -->
+  <div class="row banana text-white  mt-5 py-5 mb-5">
+    <div class="col-md-6 text-center mb-5">
+      <img src="images/shopnew.png" class="img-fluid" alt="order" />
+    </div>
+    <div class="col-md-6 text-center ">
+      <h1 class="planner mt-5 mb-5">Plan your Groceries <br>On Fruitluu with ease<br>to maintain a Healthy routine</h1>
+     
+           <!-- Button trigger modal -->
+<button type="button" class="btn btn-success planner" data-bs-toggle="modal" data-bs-target="#authModal">
+  Get started
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Apple</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+           <!-- Button to open modal -->
+
+
+      <div class="modal-body">
+            
+        ...
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Add to cart</button>
+        <button type="button" class="btn btn-primary"><a href="shop.html">Shop</a></button>
+      </div>
+    </div>
+  </div>
+</div>
+    </div>
+  </div>
+
+  <!-- Juice Section -->
+  <div class="row mt-5 text-center">
+    <h2>Juicy and Affordable</h2>
+   
+  </div>
+       <div class="container mt-5 ">
+  <h4 class="text-center mb-4 text-white passion">We are passionate about how you want to be served</h4>
+  <div class="row text-center text-white">
+    <div class="col-md-4 mb-4">
+      <img src="images/buy.jpg" class="img-fluid rounded-circle mb-2" style="width: 90px;" alt="Delivery Options" />
+      <div class="text-box">
+        <span style="color:black;"><strong>Flexible Delivery</strong></span><br />
+        Choose from a range of delivery options to fit your schedule.
+      </div>    <div class="vertical-line"></div>    </div>
+         
+    <div class="col-md-4 mb-4">
+      <img src="images/delivery.jpg" class="img-fluid rounded-circle mb-2" style="width: 90px;" alt="Fast Delivery" />
+      <div class="text-box">
+         <span style="color:black;"><strong>Quick Energy Boost</strong></span><br />
+        Enjoy same-day delivery and fresh fruit energy when you need it most.
+      </div>    <div class="vertical-line"></div>    </div>
+         
+    <div class="col-md-4 mb-4">
+      <img src="images/order.jpg" class="img-fluid rounded-circle mb-2" style="width: 90px;" alt="Ordering" />
+      <div class="text-box">
+        <span style="color:black;"><strong>🛒 Easy Ordering</strong></span><br />
+        Browse, customize, and order your fruit in just a few clicks.
+      </div>
+    </div>
+  </div>
+</div>
+
+  <!-- Partners -->
+  <div class="row mt-5 footer py-5">
+    <h2 class="text-center text-muted" style="font-family:Cursive;">Our Partners</h2>
+    <marquee>
+      <img src="images/partner1.png" width="100px"/>
+      <img src="images/partner2.jpeg" width="200px"/>
+      <img src="images/partner3.png" width="200px"/>
+      <img src="images/partner4.png" width="200px"/>
+      <img src="images/partner5.png" width="200px"/>
+      <img src="images/partner6.png" width="200px"/>
+      <img src="images/partner7.png" width="150px"/>
+      <img src="images/partner7.jpeg" width="150px"/>
+    </marquee>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer style="background-color:#f5f5f5; padding: 40px 20px; font-family: Arial, sans-serif;">
+  <div class="container d-flex flex-wrap justify-content-between gap-4">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15857.733139730031!2d3.45!3d6.466666900000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x103bf48e1f7f0595%3A0xd636bdb81fb9e5e9!2sBanana%20Island!5e0!3m2!1sen!2sng!4v1749512587325!5m2!1sen!2sng" width="400" height="300" allowfullscreen loading="lazy"></iframe>
+
+    <div>
+      <h3 style="color: #4CAF50;">Fruitluu! Co.</h3>
+      <p>Delivering nature’s best, fresh to your doorstep.</p>
+      <p>&copy; 2025 Fruitluu! Co. All rights reserved.</p>
+    </div>
+
+    <div>
+      <h4>Follow Us</h4>
+      <a href="#"><img src="images/facebook.jpeg" width="20px" alt="Facebook" /></a> |
+      <a href="#"><img src="images/instagram.jpeg" width="20px" alt="Instagram" /></a> |
+      <a href="#"><img src="images/x.jpeg" width="20px" alt="X" /></a>
+    </div>
+
+    <div>
+      <h4>Contact Us</h4>
+      <p>Email: hello@fruitluu.com</p>
+      <p>Phone: +234 9060987697</p>
+      <p>Location: Banana Island, Lagos, Nigeria</p>
+      <img src="images/footer.png" width="100px" />
+    </div>
+  </div>
+</footer>
+       <!-- Auth Modal -->
+<div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4">
+      <div class="modal-header border-bottom-0">
+        <h5 class="modal-title w-100 text-center" id="authModalLabel">Welcome to Fruitluu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+
+      <!-- Tabs -->
+      <ul class="nav nav-tabs nav-fill px-3" id="authTabs" role="tablist">
+        <li class="nav-item" role="presentation">
+          <button class="nav-link active" id="login-tab" data-bs-toggle="tab" data-bs-target="#loginTab" type="button" role="tab">
+            Login
+          </button>
+        </li>
+        <li class="nav-item" role="presentation">
+          <button class="nav-link" id="signup-tab" data-bs-toggle="tab" data-bs-target="#signupTab" type="button" role="tab">
+            Sign Up
+          </button>
+        </li>
+      </ul>
+
+      <div class="tab-content p-4" id="authTabsContent">
+        <!-- Login Form -->
+        <div class="tab-pane fade show active" id="loginTab" role="tabpanel">
+          <form>
+            <div class="mb-3">
+              <label for="loginEmail" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="loginEmail" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label for="loginPassword" class="form-label">Password</label>
+              <input type="password" class="form-control" id="loginPassword" placeholder="Enter your password">
+            </div>
+            <div class="mb-3 form-check">
+              <input type="checkbox" class="form-check-input" id="rememberMe">
+              <label class="form-check-label" for="rememberMe">Remember me</label>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Login</button>
+          </form>
+        </div>
+
+        <!-- Sign Up Form -->
+        <div class="tab-pane fade" id="signupTab" role="tabpanel">
+          <form>
+            <div class="mb-3">
+              <label for="signupName" class="form-label">Full Name</label>
+              <input type="text" class="form-control" id="signupName" placeholder="Enter your full name">
+            </div>
+            <div class="mb-3">
+              <label for="signupEmail" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="signupEmail" placeholder="Enter your email">
+            </div>
+            <div class="mb-3">
+              <label for="signupPassword" class="form-label">Password</label>
+              <input type="password" class="form-control" id="signupPassword" placeholder="Create a password">
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Sign Up</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
